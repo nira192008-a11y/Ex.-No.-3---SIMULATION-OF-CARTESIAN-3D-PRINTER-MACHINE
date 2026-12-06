@@ -52,16 +52,6 @@
 
 
 
-## OUTPUT
-<img width="802" height="752" alt="image" src="https://github.com/user-attachments/assets/896cba5d-f26d-4364-8cc3-4caa5a736029" />
-
-
-<img width="747" height="968" alt="image" src="https://github.com/user-attachments/assets/73739656-d0cb-45c3-b724-f22ca9bd1e7f" />
-
-<img width="621" height="582" alt="image" src="https://github.com/user-attachments/assets/10fba2ac-0ad7-454d-8a0a-49aa44625039" />
-
-
-<img width="691" height="978" alt="image" src="https://github.com/user-attachments/assets/48475b41-44be-4619-abed-ca21ae922291" />
 
 
 
