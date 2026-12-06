@@ -50,11 +50,13 @@
 ## OUTPUT
 ![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/3b394ffa-4aea-4e56-a12b-eccab47afee5)
 
-![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/cf47ce68-c7b4-4cbc-b57f-ccd68b7bcbb7)
+<img width="747" height="968" alt="image" src="https://github.com/user-attachments/assets/73739656-d0cb-45c3-b724-f22ca9bd1e7f" />
 
-![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/803397cb-5685-4bc2-82c2-6b1d1e3a2eec)
+<img width="621" height="582" alt="image" src="https://github.com/user-attachments/assets/10fba2ac-0ad7-454d-8a0a-49aa44625039" />
 
-![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/45ac4da8-f236-4e23-b0ce-a77aac6ac8b0)
+
+<img width="691" height="978" alt="image" src="https://github.com/user-attachments/assets/48475b41-44be-4619-abed-ca21ae922291" />
+
 
 
 ## Output:
