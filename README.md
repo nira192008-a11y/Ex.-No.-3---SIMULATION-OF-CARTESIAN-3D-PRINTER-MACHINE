@@ -17,6 +17,8 @@
 ###   4.	When the first part is selected then it will open in the blank space in the left side of the screen.
 ###   5.	Further, when the correct part will be selected then it will get assembled with the previously selected part/parts.
 ###   6.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
+<img width="802" height="752" alt="image" src="https://github.com/user-attachments/assets/896cba5d-f26d-4364-8cc3-4caa5a736029" />
+
 
 ## For Y-Axis Assembly
 ###   1.	Select Y-Axis Assembly from the visible list.
@@ -26,6 +28,9 @@
 ###   5.	Further, when the correct part will be selected then it will get assembled with the previously selected part/parts.
 ###   6.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
 
+<img width="747" height="968" alt="image" src="https://github.com/user-attachments/assets/73739656-d0cb-45c3-b724-f22ca9bd1e7f" />
+
+
 ## For Z-Axis Assembly
 ###   1.	Select Z-Axis Assembly from the visible list.
 ###   2.	All the parts related to Z-Axis will be shown on the screen.
@@ -34,6 +39,8 @@
 ###   5.	Further, when the correct part will be selected then it will get assembled with the previously selected part/parts.
 ###   6.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
 
+<img width="621" height="582" alt="image" src="https://github.com/user-attachments/assets/10fba2ac-0ad7-454d-8a0a-49aa44625039" />
+
 ## For Complete-Axis Assembly
 ###   1.	Select Complete-Axis Assembly from the visible list.
 ###   2.	All the parts related to Complete-Axis will be shown on the screen.
@@ -41,14 +48,13 @@
 ###   4.	When the first part is selected then it will open in the blank space in the left side of the screen.
 ###   5.	Further, when the correct part will be selected then it will get assembled with the previously selected part/parts.
 ###   6.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
+<img width="691" height="978" alt="image" src="https://github.com/user-attachments/assets/48475b41-44be-4619-abed-ca21ae922291" />
 
-## Playing with Axes
-###   1.	Move the x-axis slider or enter the value (within the given range) in the given text box and press/select ENTER. Now observe the movement of the x-axis assembly.
-###   2.	Move the y-axis slider or enter the value (within the given range) in the given text box and press/select ENTER. Now observe the movement of the y-axis assembly.
-###   3.	Move the z-axis slider or enter the value (within the given range) in the given text box and press/select ENTER. Now observe the movement of the z-axis assembly.
+
 
 ## OUTPUT
-![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/3b394ffa-4aea-4e56-a12b-eccab47afee5)
+<img width="802" height="752" alt="image" src="https://github.com/user-attachments/assets/896cba5d-f26d-4364-8cc3-4caa5a736029" />
+
 
 <img width="747" height="968" alt="image" src="https://github.com/user-attachments/assets/73739656-d0cb-45c3-b724-f22ca9bd1e7f" />
 
